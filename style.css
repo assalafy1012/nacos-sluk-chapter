@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-image: url(logo.jpg);
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  text-align: center;
+}
+
+.auth-btn {
+  background: #0eba8f;
+  color: #fff;
+}
+
+.card {
+  background: #f2f8f8;
+  max-width: 420px;
+  margin: 20px auto;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.logo {
+  width: 100px;
+  margin-bottom: 10px;
+}
+
+.notice {
+  background: #c128b7;
+  color: #17d326f3;
+  padding: 12px;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.top-actions {
+  margin: 15px 0;
+}
+
+.btn {
+  background: #0eba8f;
+  border: none;
+  padding: 12px 20px;
+  margin: 5px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+h2 {
+  color: #1b6f3a;
+  margin-bottom: 10px;
+}
+
+.student-login {
+  color: #1b6f3a;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  text-align: left;
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+
+.input-group {
+  display: flex;
+  background: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid #ccc;
+}
+
+.input-group input {
+  flex: 1;
+  border: none;
+  padding: 12px;
+  font-size: 15px;
+}
+
+.input-group input:focus {
+  outline: none;
+}
+
+.icon {
+  padding: 12px;
+  background: #f1f1f1;
+}
+
+.submit-btn {
+  width: 100%;
+  background: #de0de1;
+  color: #fff;
+  padding: 14px;
+  border: none;
+  border-radius: 6px;
+  font-size: 18px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.enquiry {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.email {
+  font-weight: bold;
+}
+
+.green {
+  color: #1b6f3a;
+}
+
+footer {
+  background: #0b7a3b;
+  color: #fff;
+  padding: 12px;
+  margin-top: 30px;
+  font-size: 14px;
+}
